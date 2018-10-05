@@ -8,7 +8,7 @@
     - その他: 対応なし
 
 # APIリファレンス
-- [APIリファレンス](https://github.com/Yuta1004/ShirasunaKondateServerV3/wiki/API%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9, "APIリファレンス")
+- [APIリファレンス](https://github.com/Yuta1004/ShirasunaKondateServerV3/wiki/API%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 # API利用について
 - 特に制限はありません
