@@ -28,6 +28,7 @@
 |:----|:----|
 | Bad Request. Arguments is missing. | 必要なパラメータがクエリストリングに含まれていません |
 | Bad Request. Argument value is incorrect. | パラメータの値が不正です．year/month/dateパラメータには整数型を指定してください． |
+| Data is not registered. | 要求された日時の献立情報はサーバ上に存在しません |
 
 # 情報取得
 ## 献立情報を取得する
