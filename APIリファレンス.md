@@ -99,11 +99,11 @@
 			"キャベツと油揚げの味噌汁"
 		],
 		"nutritive_list": {
-			"calorie": "828",
-			"carbohydrate": "110.8",
-			"lipid": "14.2",
-			"protein": "24.4",
-			"salt": "2.9"
+			"calorie": 828,
+			"carbohydrate": 110.8,
+			"lipid": 14.2,
+			"protein": 24.4,
+			"salt": 2.9
 		}
 	},
 	"lunch": {
@@ -114,11 +114,11 @@
 			"牛乳"
 		],
 		"nutritive_list": {
-			"calorie": "459",
-			"carbohydrate": "196.7",
-			"lipid": "16.2",
-			"protein": "32.4",
-			"salt": "6.6"
+			"calorie": 459,
+			"carbohydrate": 196.7,
+			"lipid": 16.2,
+			"protein": 32.4,
+			"salt": 6.6
 		}
 	},
 	"dinner": {
@@ -131,11 +131,11 @@
 			"もやしと麩の味噌汁"
 		],
 		"nutritive_list": {
-			"calorie": "794",
-			"carbohydrate": "130.8",
-			"lipid": "15.1",
-			"protein": "28.6",
-			"salt": "3.7"
+			"calorie": 794,
+			"carbohydrate": 130.8,
+			"lipid": 15.1,
+			"protein": 28.6,
+			"salt": 3.7
 		}
 	}
 }
