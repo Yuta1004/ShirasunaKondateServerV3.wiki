@@ -61,16 +61,16 @@
 |:----|:----|:----|
 | code	| Number | ステータスコード．詳しくは，「ステータスコード」を参照してください． |
 | date | String | 日付を文字列型にしたもの．形式は**yyyyMMdd**です． |
-| breakfast | Object | 朝食情報を含むオブジェクト．プロパティ*menu_list*と*nutritive_list*を含みます． |
-| lunch | Object | 昼食情報を含むオブジェクト．プロパティ*menu_list*と*nutritive_list*を含みます． |
-| dinner | Object | 夕食情報を含むオブジェクト．プロパティ*menu_list*と*nutritive_list*を含みます． |
+| breakfast | Object | 朝食情報を含むオブジェクト．オブジェクトの詳細は下表を参照してください， |
+| lunch | Object | 昼食情報を含むオブジェクト．オブジェクトの詳細は下表を参照してください |
+| dinner | Object | 夕食情報を含むオブジェクト．オブジェクトの詳細は下表を参照してください |
 
 朝食/昼食/夕食情報オブジェクトの詳細は以下の通りです．
 
 | プロパティ | タイプ | 説明 |
 |:----|:----|:----|
 | menu_list | Array<String> | 献立情報　|
-| nutritive_list | Object | 栄養情報を含むオブジェクト．プロパティの詳細は下表を参照してください． |
+| nutritive_list | Object | 栄養情報を含むオブジェクト．オブジェクトの詳細は下表を参照してください． |
 
 栄養情報オブジェクトの詳細は以下の通りです．
 
