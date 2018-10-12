@@ -76,11 +76,11 @@
 
 | プロパティ | タイプ | 説明 |
 |:----|:----|:----|
-| calorie | String | カロリー(kcal) |
-| carbohydrate | String | タンパク質(g) |
-| lipid | String | 脂質(g) |
-| protein | String | 炭水化物(g) |
-| salt | String | 塩分(g) |
+| calorie | Number | カロリー(kcal) |
+| carbohydrate | Number | タンパク質(g) |
+| lipid | Number | 脂質(g) |
+| protein | Number | 炭水化物(g) |
+| salt | Number | 塩分(g) |
 
 実際のJSONオブジェクトを以下に示します．  
 <details><summary>2018年9月13日の献立情報JSONオブジェクト</summary><div>
